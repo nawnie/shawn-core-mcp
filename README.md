@@ -33,7 +33,10 @@ an MCP can raise a provider's actual context window.
 
 ## Run locally
 
+Requires Python 3.11 or newer. From the repository root, install the package before running the server or tests:
+
 ```powershell
+python -m pip install -e .
 python -m unittest discover -s tests -v
 $env:SHAWN_CORE_GIT_ROOTS = "<local-repository-root>"
 python -m shawn_core_mcp.server
